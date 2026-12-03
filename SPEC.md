@@ -74,7 +74,7 @@ For each subject:
 
 ## 8. Look and feel
 
-[TO DECIDE]
+pleasant, clean, purple
 
 ## 9. Not doing
 
